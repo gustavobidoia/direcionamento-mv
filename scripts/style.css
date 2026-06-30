@@ -8,7 +8,7 @@
     --amarelo: #bdad23;
     --amarelo-escuro: #57580b;
     --branco: rgb(249, 251, 250);
-    --fundo-icon: #e9f5fd;
+    --fundo-icon-azul: #e9f5fd;
     --fundo-icon-verde: #e0fade;
     --fundo-icon-amarelo: #f7f8d1;
     --borda: rgba(0, 0, 0, 0.12);
@@ -114,13 +114,14 @@ main{
 
 .ambiente-titulo img{
     width: 3vw;
-    background-color: var(--azul-claro);
+    background-color: var(--verde-claro);
     padding: 0.5vw;
     border-radius: 0.8vw;
 }
 
 #simul .ambiente-titulo img{
     background-color: var(--verde-claro);
+    background-color: var(--azul-claro);
 }
 
 #treina .ambiente-titulo img{
@@ -132,12 +133,13 @@ main{
 }
 
 .ambiente-titulo h1{
-    color: var(--azul-claro);
+    color: var(--verde-claro);
     font-size: 1.5vw;
 }
 
 #simul .ambiente-titulo h1{
     color: var(--verde-claro);
+    color: var(--azul-claro);
 }
 
 #treina .ambiente-titulo h1{
@@ -155,13 +157,13 @@ main{
 }
 
 .mostrar-sistemas p{
-    color: var(--azul-claro);
+    color: var(--verde-claro);
     font-size: 0.8vw;
     font-weight: 500;
 }
 
 #simul .mostrar-sistemas p{
-    color: var(--verde-claro);
+    color: var(--azul-claro);
 }
 
 #treina .mostrar-sistemas p{
@@ -194,13 +196,13 @@ main{
 .sistema img{
     width: 3.5vw;
     padding: 0.8vw;
-    background-color: var(--fundo-icon);
+    background-color: var(--fundo-icon-verde);
     border-radius: 1vw;
     margin-top: 1.5vw;
 }
 
 #simul .sistema img{
-    background-color: var(--fundo-icon-verde);
+    background-color: var(--fundo-icon-azul);
 }
 
 #treina .sistema img{
@@ -208,12 +210,12 @@ main{
 }
 
 .sistema h2{
-    color: var(--azul-escuro);
+    color: var(--verde-escuro);
     font-size: 1.3vw;
 }
 
 #simul .sistema h2{
-    color: var(--verde-escuro);
+    color: var(--azul-escuro);
 }
 
 #treina .sistema h2{
@@ -221,13 +223,13 @@ main{
 }
 
 .sistema p{
-    color: var(--azul-escuro);
+    color: var(--verde-escuro);
     font-size: 0.75vw;
     margin-bottom: 1vw;
 }
 
 #simul .sistema p{
-    color: var(--verde-escuro);
+    color: var(--azul-escuro);
 }
 
 #treina .sistema p{
@@ -237,7 +239,7 @@ main{
 .sistema a{
     color: var(--branco);
     text-decoration: none;
-    background-color: var(--azul-claro);
+    background-color: var(--verde-claro);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -249,7 +251,7 @@ main{
 }
 
 #simul .sistema a{
-    background-color: var(--verde-claro);
+    background-color: var(--azul-claro);
 }
 
 #treina .sistema a{
@@ -268,9 +270,9 @@ main{
 }
 
 .mostrar-mais p{
-    font-size: 0.8vw;
-    font-weight: 500;
-    color: #444242;
+    font-size: 1vw;
+    font-weight: 600;
+    color: var(--azul-escuro);
 }
 
 .mostrar-mais img{
